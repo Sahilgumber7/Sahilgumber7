@@ -1,8 +1,8 @@
 # Hi, I'm Sahil Gumber ??
 
-**AI software engineer | Agentic AI, backend systems, and mobile products**
+**AI software engineer | AI systems, backend engineering, and product development**
 
-I'm based in Delhi, India. At PsyTech, I work on conversational voice AI, backend services, and geospatial software. Previously, I built fleet management apps at KaptickVenture and an event booking app at PYOP.
+I'm based in Delhi, India. I build AI-powered products across agents, automation, retrieval, evaluation, and applied machine learning, along with the backend and user-facing software that makes them useful. My work also spans mobile apps and geospatial systems. At PsyTech, I've worked on conversational AI, backend services, automation, and spatial simulations. Previously, I built fleet management apps at KaptickVenture and an event booking app at PYOP.
 
 ## Selected work
 
